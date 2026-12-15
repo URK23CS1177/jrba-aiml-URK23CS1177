@@ -29,4 +29,4 @@ The project uses pandas, scikit-learn, matplotlib, pytest and the Python standar
 
 ## Repository
 
-Replace this section with your public GitHub repository URL before submitting.
+https://github.com/URK23CS1177/jrba-aiml-URK23CS1177
