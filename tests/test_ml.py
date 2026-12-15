@@ -27,7 +27,8 @@ def test_baseline_model(customers):
 
 def test_load_raw_keeps_text():
     raw = prep.load_raw("data/customers.csv")
-    assert raw.dtypes.astype(str).eq("object").all()
+    assert all(pd.api.types.is_string_dtype(dt) for dt in raw.dtypes)
+
 
 def test_clean_input_unchanged():
     raw = prep.load_raw("data/customers.csv")
